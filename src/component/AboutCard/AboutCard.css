@@ -1,0 +1,56 @@
+.about-card {
+  overflow: hidden;
+  position: relative;
+  height: 280px;
+  padding: 10px;
+  border: none;
+  text-align: start;
+  margin: auto;
+  background-color: #FFFFFF;
+  transition: all 0.5s ease 0s;
+  box-shadow: 0 -2px 20px rgb(0 0 0 / 12%);
+}
+
+.aboutbox-img {
+  width: 70px;
+  transition: all 0.5s ease-in-out;
+}
+
+.aboutbox-img:hover {
+  @include transition2;
+  -webkit-transform: scale(1.5);
+  transition: all 0.5s ease-in-out;
+  -o-transition: all 0.5s ease-in-out;
+  -moz-transition: all 0.5s ease-in-out;
+  -webkit-transition: all 0.5s ease-in-out;
+}
+
+.aboutbox-title {
+  font-size: 32px;
+  line-height: 42px;
+  font-weight: 700;
+  line-height: 33px;
+  text-align: left;
+  font-family: 'tt_commonsdemibold', sans-serif;
+}
+
+.aboutbox-text {
+  text-align: left;
+  font-size: 18px;
+  color: #6a6a6a;
+  line-height: 36px;
+}
+
+/* ........media query..... */
+
+@media only screen and (min-width: 319px) and (max-width:375) {
+  .about-card {
+    height: 450px;
+  }
+}
+
+@media screen and (max-width: 980px) {
+  .about-card {
+    height: 300px;
+  }
+}

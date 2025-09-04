@@ -1,0 +1,6 @@
+REACT_APP_API_Candiate = http://103.1.100.53:4000/candidate/
+REACT_APP_API_Feedback = http://103.1.100.53:4000/feedback/
+REACT_APP_API_Position = http://103.1.100.53:4000/position/
+REACT_APP_API_Blog = http://103.1.100.53:4000/blogs
+REACT_APP_API_Blogid = http://103.1.100.53:4000/blog/
+REACT_APP_API_Case = http://103.1.100.53:4000/case-study
